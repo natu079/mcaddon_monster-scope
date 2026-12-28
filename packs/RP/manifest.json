@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "monster-scope RP",
+    "description": "monster-scope resource pack",
+    "uuid": "c8b694f0-adf4-4175-b593-bb4f5f667a54",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "1581349a-36df-423a-bf2e-8d875f2d0a66",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}
