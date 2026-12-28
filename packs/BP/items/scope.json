@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "monster_scope:scope",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "ms_scope",
+      "minecraft:max_stack_size": 1,
+      "minecraft:display_name": {
+        "value": "item.monster_scope:scope"
+      },
+      "minecraft:glint": true,
+      "minecraft:hand_equipped": true,
+      "minecraft:use_modifiers": {
+        "use_duration": 0.05,
+        "movement_modifier": 1.0
+      },
+      "minecraft:cooldown": {
+        "category": "monster_scope:scope",
+        "duration": 0.5
+      }
+    }
+  }
+}

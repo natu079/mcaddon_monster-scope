@@ -1,8 +1,8 @@
 {
   "format_version": 2,
   "header": {
-    "name": "monster-scope RP",
-    "description": "monster-scope resource pack",
+    "name": "魔物図鑑スコープ RP",
+    "description": "魔物図鑑スコープのアイテム・UIアイコン・パーティクル・言語ファイル",
     "uuid": "c8b694f0-adf4-4175-b593-bb4f5f667a54",
     "version": [
       0,

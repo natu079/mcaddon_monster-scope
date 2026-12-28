@@ -1,8 +1,8 @@
 {
   "format_version": 2,
   "header": {
-    "name": "monster-scope BP",
-    "description": "monster-scope behavior pack",
+    "name": "魔物図鑑スコープ BP",
+    "description": "モブをスキャンして図鑑に登録する魔物図鑑スコープのビヘイビアパック",
     "uuid": "5c88c85b-963f-4443-82d2-9b13c3c416ec",
     "version": [
       0,
