@@ -1,0 +1,70 @@
+{
+  "slug": "monster-scope",
+  "title": "Monster Scope",
+  "category": "Minecraft Addon",
+  "collection": "minecraft-addons",
+  "version": "1.0.0",
+  "released": "2026.12",
+  "status": "公開中",
+  "stamp": "Live",
+  "cardText": "モブをスキャンして図鑑に登録するアドオン。HPバー付きスキャンHUDと48種の魔物図鑑UIを搭載。",
+  "description": "モブに照準を合わせてスキャンすると、名前・HPバー・図鑑番号がHUDに表示され、初回スキャンで魔物図鑑に登録されるアドオンです。ボス・敵対・中立・友好の4分類、全48種のモブを収録。ダークネイビー＋ゴールド＋パープルの図鑑メニューで、発見率の進捗バーや詳細ページ、スキャンガイドを確認できます。新発見時にはタイトル・専用効果音・スパークパーティクルでお知らせし、最大HP・討伐数・初回発見日を自動で記録します。",
+  "facts": [
+    {
+      "label": "公開",
+      "value": "2026.12"
+    },
+    {
+      "label": "バージョン",
+      "value": "1.0.0"
+    },
+    {
+      "label": "担当",
+      "value": "企画・実装"
+    },
+    {
+      "label": "構成",
+      "value": "TypeScript / Minecraft Bedrock Script API"
+    },
+    {
+      "label": "配信",
+      "value": "CurseForge / クラフターズコロニー / AORIN / GitHub"
+    }
+  ],
+  "links": [
+    {
+      "label": "CurseForge で見る",
+      "url": "https://www.curseforge.com/minecraft-bedrock/addons/monster-scope",
+      "primary": true
+    },
+    {
+      "label": "AORIN で見る",
+      "url": "https://aorin.net/v/Monster-Scope-gm0Y/"
+    },
+    {
+      "label": "GitHub で見る",
+      "url": "https://github.com/natu079/mcaddon_monster-scope"
+    }
+  ],
+  "images": {
+    "icon": "art/pack_icon_512.png",
+    "screenshots": [
+      {
+        "src": "share/v1.0.0/screenshots/01-warden-scan.jpg",
+        "alt": "ウォーデンに照準を合わせたスキャンHUD（登録済み・HPバー・スキャン枠）"
+      },
+      {
+        "src": "share/v1.0.0/screenshots/02-bestiary-home.jpg",
+        "alt": "図鑑トップ（全48種コンプリート表示と分類メニュー）"
+      },
+      {
+        "src": "share/v1.0.0/screenshots/03-categories.jpg",
+        "alt": "4分類とスキャンガイドのメニュー"
+      },
+      {
+        "src": "share/v1.0.0/screenshots/04-boss-entries.jpg",
+        "alt": "ボス分類の一覧（エンダードラゴン、ウィザー、ウォーデン、エルダーガーディアン）"
+      }
+    ]
+  }
+}

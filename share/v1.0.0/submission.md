@@ -7,11 +7,18 @@
 
 ## 公開状況（2026-12-29）
 
-- GitHub: **未公開** — リポジトリ / タグ / Release を作成予定
-- CurseForge: **未投稿** — プロジェクト作成・ファイル審査待ち
-- MCPEDL: **未同期** — CurseForge 承認後に CurseForge Import（Project ID 未取得）
-- クラフターズコロニー: **未投稿**
-- AORIN: **未投稿**
+- GitHub: **公開済み** — https://github.com/natu079/mcaddon_monster-scope/releases/tag/v1.0.0
+  - リポジトリ: https://github.com/natu079/mcaddon_monster-scope
+- CurseForge: **審査中** — https://www.curseforge.com/minecraft-bedrock/addons/monster-scope （Project ID 1914852）
+  - 管理画面: https://authors.curseforge.com/#/projects/1914852/files
+  - ファイル: `Monster Scope v1.0.0`（Release / 26.70）— Under Review
+  - ライセンス: MIT / Allow distribution to 3rd party
+  - Source: https://github.com/natu079/mcaddon_monster-scope
+  - ギャラリー: スクリーンショット4枚＋`MCPEDL`タイトルのサムネイルを登録済み
+- AORIN: **公開済み** — https://aorin.net/v/Monster-Scope-gm0Y/
+  - 説明文・スクリーンショット4枚・v1.0.0ファイル・MITライセンス・AIで生成タグを設定済み
+- クラフターズコロニー: **未投稿** — ログイン後に投稿
+- MCPEDL: **未同期** — CurseForge 承認後に CurseForge Import（Project ID 1914852）を実行
 
 ## 用意するファイル
 
@@ -40,10 +47,10 @@ MCPEDL 同期用に、ギャラリー内の1枚（`mcpedl_thumbnail_720x340.png`
 | --- | --- |
 | Project name | `Monster Scope` |
 | Slug | `monster-scope` |
-| Summary | Monster Scope is a monster bestiary add-on for Minecraft Bedrock. Scan mobs to register them, fill your HUD with name and HP info, and collect all 48 species. |
+| Summary | Scan mobs to register them in a stylish bestiary with HP-bar HUD, discovery effects, and 48 species to collect. |
 | Game | `Minecraft Bedrock` |
 | Project class | `Addons` |
-| Categories | `Utility` / `Adventure`（CurseForge の選択肢に合わせる） |
+| Categories | `Utility` |
 | License | `MIT` |
 | Project Distribution | **allow 3rd party distribution を有効** |
 | Version | `1.0.0` |
@@ -52,7 +59,7 @@ MCPEDL 同期用に、ギャラリー内の1枚（`mcpedl_thumbnail_720x340.png`
 ### 短い説明（英語）
 
 ```
-Scan mobs to register them in a stylish bestiary. Target HUD with HP bars, discovery effects, 48 species to collect, and records of max HP and defeats.
+Scan mobs to register them in a stylish bestiary with HP-bar HUD, discovery effects, and 48 species to collect.
 ```
 
 ### 短い説明（日本語）
@@ -63,8 +70,9 @@ Scan mobs to register them in a stylish bestiary. Target HUD with HP bars, disco
 
 ## 主要リンク
 
-- GitHub: 未作成
-- CurseForge: 未作成（プロジェクトID取得後に追記）
-- クラフターズコロニー: 未作成
-- AORIN: 未作成
-- MCPEDL: 未同期
+- GitHub: https://github.com/natu079/mcaddon_monster-scope
+- GitHub Release: https://github.com/natu079/mcaddon_monster-scope/releases/tag/v1.0.0
+- CurseForge: https://www.curseforge.com/minecraft-bedrock/addons/monster-scope （Project ID 1914852 / 審査中）
+- AORIN: https://aorin.net/v/Monster-Scope-gm0Y/
+- クラフターズコロニー: 未投稿
+- MCPEDL: https://mcpedl.com/monster-scope/ （CurseForge 承認後に同期予定）
