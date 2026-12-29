@@ -77,6 +77,7 @@ send "particle monster_scope:lock_marker 0 104 0"
 send "particle monster_scope:scan_spark 0 104 0"
 send "give @a monster_scope:scope"
 send "monster_scope:scan"
+send "monster_scope:unlock_all"
 sleep 3
 
 if grep -Eiq "unknown particle|no particle|unknown command|not registered|unknown item" "$screen_log"; then

@@ -22,6 +22,7 @@ export interface MobDef {
   name: LocalizedText;
   desc: LocalizedText;
   icon: string;
+  maxHp: number;
 }
 
 interface RawMob {
@@ -372,6 +373,57 @@ const RAW_MOBS: RawMob[] = [
   },
 ];
 
+const DEFAULT_MAX_HP: Record<string, number> = {
+  "minecraft:ender_dragon": 200,
+  "minecraft:wither": 300,
+  "minecraft:warden": 500,
+  "minecraft:elder_guardian": 80,
+  "minecraft:zombie": 20,
+  "minecraft:skeleton": 20,
+  "minecraft:creeper": 20,
+  "minecraft:spider": 16,
+  "minecraft:cave_spider": 12,
+  "minecraft:enderman": 40,
+  "minecraft:witch": 26,
+  "minecraft:wither_skeleton": 20,
+  "minecraft:pillager": 24,
+  "minecraft:vindicator": 24,
+  "minecraft:evocation_illager": 24,
+  "minecraft:ravager": 100,
+  "minecraft:phantom": 20,
+  "minecraft:drowned": 20,
+  "minecraft:blaze": 20,
+  "minecraft:ghast": 10,
+  "minecraft:slime": 16,
+  "minecraft:guardian": 30,
+  "minecraft:iron_golem": 100,
+  "minecraft:wolf": 8,
+  "minecraft:bee": 10,
+  "minecraft:piglin": 16,
+  "minecraft:zombie_pigman": 20,
+  "minecraft:polar_bear": 30,
+  "minecraft:llama": 15,
+  "minecraft:panda": 20,
+  "minecraft:goat": 10,
+  "minecraft:pig": 10,
+  "minecraft:cow": 10,
+  "minecraft:sheep": 8,
+  "minecraft:chicken": 4,
+  "minecraft:rabbit": 3,
+  "minecraft:horse": 20,
+  "minecraft:cat": 10,
+  "minecraft:parrot": 6,
+  "minecraft:bat": 6,
+  "minecraft:squid": 10,
+  "minecraft:turtle": 30,
+  "minecraft:axolotl": 14,
+  "minecraft:sniffer": 14,
+  "minecraft:allay": 20,
+  "minecraft:camel": 32,
+  "minecraft:armadillo": 12,
+  "minecraft:frog": 10,
+};
+
 const CATEGORY_BY_ID = new Map(CATEGORIES.map((cat) => [cat.id, cat]));
 
 export const MOBS: MobDef[] = RAW_MOBS.map((raw, index) => {
@@ -388,6 +440,7 @@ export const MOBS: MobDef[] = RAW_MOBS.map((raw, index) => {
     name: { ja: names.ja, en: names.en },
     desc: { ja: raw.descJa, en: raw.descEn },
     icon: category.icon,
+    maxHp: DEFAULT_MAX_HP[raw.id] ?? 20,
   };
 });
 

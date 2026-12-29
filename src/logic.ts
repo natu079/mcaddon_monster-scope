@@ -65,6 +65,28 @@ export function normalizeProgress(raw: unknown): PlayerProgress {
   }
 }
 
+export function unlockAllMobs(
+  progress: PlayerProgress,
+  day: number,
+  mobs: MobDef[] = MOBS
+): number {
+  let newly = 0;
+  for (const mob of mobs) {
+    if (!isDiscovered(progress, mob.id)) {
+      progress.seen[mob.id] = Math.max(0, Math.floor(day));
+      newly += 1;
+    }
+    progress.maxHp[mob.id] = Math.max(
+      progress.maxHp[mob.id] ?? 0,
+      mob.maxHp
+    );
+    if (progress.kills[mob.id] === undefined) {
+      progress.kills[mob.id] = 0;
+    }
+  }
+  return newly;
+}
+
 export function getMobRecord(
   progress: PlayerProgress,
   mobId: string

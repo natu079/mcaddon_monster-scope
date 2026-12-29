@@ -43,6 +43,7 @@ import {
   normalizeProgress,
   pageItems,
   seenCount,
+  unlockAllMobs,
   type Lang,
   type PlayerProgress,
 } from "./logic";
@@ -651,6 +652,32 @@ world.afterEvents.entityDie.subscribe((event) => {
   });
 });
 
+function unlockAllDebug(player: Player): void {
+  const lang = langOf(player);
+  const progress = getProgress(player);
+  const before = seenCount(progress);
+  const day = Math.max(0, Math.floor(world.getDay()));
+  const newly = unlockAllMobs(progress, day);
+  saveProgress(player, progress);
+  const seen = seenCount(progress);
+
+  message(
+    player,
+    pick(
+      lang,
+      `§6◆ 魔物図鑑§r §aデバッグ解放: 全${MOBS.length}種を登録しました。 §7(発見数 ${before} → ${seen} / 新規 ${newly})`,
+      `§6◆ Bestiary§r §aDebug unlock: registered all ${MOBS.length} entries. §7(Discovered ${before} → ${seen} / new ${newly})`
+    )
+  );
+  const title = formatCompletionTitle(lang, MOBS.length);
+  showTitle(player, title.title, title.subtitle);
+  playSound(player, "random.totem", 0.7, 1.0);
+  actionBar(
+    player,
+    formatIdleHud(lang, seenCount(progress), MOBS.length)
+  );
+}
+
 system.beforeEvents.startup.subscribe((event) => {
   const registry = event.customCommandRegistry;
 
@@ -690,6 +717,26 @@ system.beforeEvents.startup.subscribe((event) => {
         };
       }
       system.run(() => scanAimedMob(player));
+      return { status: CustomCommandStatus.Success };
+    }
+  );
+
+  registry.registerCommand(
+    {
+      name: "monster_scope:unlock_all",
+      description: "Debug: unlock all 48 bestiary entries for yourself",
+      permissionLevel: CommandPermissionLevel.Any,
+      cheatsRequired: false,
+    },
+    (origin) => {
+      const player = origin.sourceEntity;
+      if (!(player instanceof Player)) {
+        return {
+          status: CustomCommandStatus.Failure,
+          message: "This command can only be run by a player.",
+        };
+      }
+      system.run(() => unlockAllDebug(player));
       return { status: CustomCommandStatus.Success };
     }
   );

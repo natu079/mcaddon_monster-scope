@@ -59,6 +59,7 @@ SBS
 | --- | --- |
 | `/monster_scope:dex` | Open the bestiary |
 | `/monster_scope:scan` | Scan the mob you are aiming at |
+| `/monster_scope:unlock_all` | **Debug**: unlock all 48 bestiary entries for yourself (keeps existing defeat counts, etc.) |
 
 ### UI style
 
@@ -116,3 +117,4 @@ This creates the pack icon, share thumbnail (`mcpedl_thumbnail_720x340.png`), an
 - The bestiary UI uses `server-ui` forms, so it follows the vanilla UI theme.
 - Defeat counts are recorded when the player directly kills the mob.
 - Max HP is the value observed at scan time.
+- `/monster_scope:unlock_all` is a debug command. It only unlocks the runner's own bestiary and does not affect other players.

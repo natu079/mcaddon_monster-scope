@@ -25,6 +25,7 @@ import {
   normalizeProgress,
   pageItems,
   seenCount,
+  unlockAllMobs,
 } from "../src/logic";
 
 test("図鑑は4分類・48種で番号が連番になっている", () => {
@@ -54,6 +55,25 @@ test("すべてのモブIDがバニラのエンティティ名に対応してい
     const key = mob.id.replace(/^minecraft:/, "");
     assert.ok(ENTITY_NAMES[key], mob.id);
   }
+});
+
+test("デバッグ解放で全種登録され、既存の記録は残る", () => {
+  for (const mob of MOBS) {
+    assert.ok(mob.maxHp > 0, mob.id);
+  }
+  const progress = emptyProgress();
+  progress.seen["minecraft:zombie"] = 2;
+  progress.kills["minecraft:zombie"] = 5;
+  progress.maxHp["minecraft:zombie"] = 20;
+  const newly = unlockAllMobs(progress, 10);
+  assert.equal(newly, 47);
+  assert.equal(seenCount(progress), 48);
+  assert.equal(progress.seen["minecraft:zombie"], 2);
+  assert.equal(progress.kills["minecraft:zombie"], 5);
+  assert.equal(progress.seen["minecraft:creeper"], 10);
+  assert.equal(progress.maxHp["minecraft:creeper"], 20);
+  assert.equal(progress.kills["minecraft:creeper"], 0);
+  assert.equal(isComplete(seenCount(progress), MOBS.length), true);
 });
 
 test("分類ごとの件数", () => {
