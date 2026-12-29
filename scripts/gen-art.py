@@ -558,6 +558,18 @@ def jp_text(text: str, size: int, color, shadow=(4, 8, 18, 255)):
     return layer
 
 
+def credit_text(text: str, color=(222, 206, 162, 255), shadow=(4, 6, 12, 255)):
+    font = ImageFont.truetype(FONT_B, 16)
+    box = font.getbbox(text)
+    w = box[2] - box[0] + 6
+    h = box[3] - box[1] + 6
+    layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    d.text((3 - box[0], 3 - box[1] + 1), text, font=font, fill=shadow)
+    d.text((3 - box[0], 3 - box[1]), text, font=font, fill=color)
+    return layer
+
+
 def draw_thumbnail(logo32: Image.Image) -> Image.Image:
     width, height = 720, 340
     img = Image.new("RGBA", (width, height), (8, 13, 28, 255))
@@ -588,7 +600,7 @@ def draw_thumbnail(logo32: Image.Image) -> Image.Image:
     img.alpha_composite(jp_text("魔物図鑑", 34, purple), (334, 178))
     img.alpha_composite(pixel_text("SCAN · COLLECT · COMPLETE", 8, 2, cyan), (336, 238))
     img.alpha_composite(pixel_text("MINECRAFT BEDROCK ADDON", 8, 2, dim), (336, 280))
-    img.alpha_composite(pixel_text("NATUNOA Studio / natu079", 7, 2, (206, 186, 136, 255)), (336, 306))
+    img.alpha_composite(credit_text("NATUNOA Studio / natu079"), (336, 295))
     return img
 
 
