@@ -1,0 +1,49 @@
+Monster Scope v1.0.0 is a monster bestiary add-on for Minecraft Bedrock Edition. Scan mobs to register them in your bestiary, and collect all 48 species in a stylish menu.
+
+Features:
+- Monster Scope item: reusable scanner. Every player starts with one on first join, and it can also be crafted.
+- Target HUD: shows the aimed mob's name, HP bar, bestiary number, and registration status on the action bar.
+- Lock-on particles: a scanner reticle appears on the aimed mob (amber for new entries, cyan for registered mobs).
+- Discovery effects: title, sound, and spark particles when a new species is registered.
+- Bestiary UI: dark navy, gold, and purple palette with custom pixel-art category icons, progress bars, pagination, detail pages, and a scan guide.
+- Records: automatically tracks max HP, defeat count, and first-seen day.
+
+Included mobs (48 species):
+- Bosses (4): Ender Dragon, Wither, Warden, Elder Guardian
+- Hostile (18): Zombie, Skeleton, Creeper, Spider, Cave Spider, Enderman, Witch, Wither Skeleton, Pillager, Vindicator, Evoker, Ravager, Phantom, Drowned, Blaze, Ghast, Slime, Guardian
+- Neutral (9): Iron Golem, Wolf, Bee, Piglin, Zombified Piglin, Polar Bear, Llama, Panda, Goat
+- Passive (17): Pig, Cow, Sheep, Chicken, Rabbit, Horse, Cat, Parrot, Bat, Squid, Turtle, Axolotl, Sniffer, Allay, Camel, Armadillo, Frog
+
+How to use:
+1. On your first join, you start with one Monster Scope (craft another if you lose it).
+2. Hold the scope in your hotbar.
+3. Aim at a mob (up to 24 blocks).
+   - The HUD shows its name, HP bar, bestiary number, and registration status.
+   - New mobs have an amber scanner reticle; registered mobs have a cyan one.
+4. Use the scope (right-click / use button) to scan.
+   - The first scan registers the mob, with a discovery title and sound.
+   - Registered mobs are marked as "Registered".
+5. Sneak + use opens the bestiary menu.
+   - Pick a category (Boss / Hostile / Neutral / Passive) to browse entries.
+   - Undiscovered mobs appear as "???".
+   - Select a discovered mob to view its other-language name, description, max HP, defeat count, and first-seen day.
+6. Choose "Scan Guide" in the bestiary menu for controls.
+
+Recipe:
+  G
+SBS
+  G
+G = Gold Ingot, S = Spyglass, B = Book
+
+Commands:
+/monster_scope:dex — open the bestiary menu
+/monster_scope:scan — scan the mob you are aiming at
+/monster_scope:unlock_all — debug command: unlock all 48 entries for yourself
+
+Notes:
+- Bestiary progress is saved per player.
+- HUD, chat, titles, the bestiary menu, and descriptions automatically switch between Japanese and English based on client language.
+- Defeat counts are recorded when the player directly kills the mob.
+- Max HP is the value observed at scan time.
+- Requires Minecraft Bedrock 1.26.70+. No experimental features required.
+- All players need the same add-on (BP/RP) installed in the world/server.

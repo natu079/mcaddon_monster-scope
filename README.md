@@ -2,7 +2,7 @@
 
 ![Monster Scope icon](art/pack_icon_512.png)
 
-Minecraft 統合版（Bedrock Edition）のモンスター図鑑アドオンです（v0.1.0）。
+Minecraft 統合版（Bedrock Edition）のモンスター図鑑アドオンです（v1.0.0）。
 **モブに照準を合わせてスキャン**すると、名前・HPバー・分類が HUD に表示され、初回スキャンで図鑑に登録されます。48種のモブを集めて、自分だけの魔物図鑑を完成させましょう。
 
 ## 追加要素

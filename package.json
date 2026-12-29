@@ -1,6 +1,6 @@
 {
   "name": "mc-addon-monster-scope",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "魔物図鑑スコープ（モブをスキャンして図鑑に登録する便利アドオン）",

@@ -2,7 +2,7 @@
 
 ![Monster Scope icon](art/pack_icon_512.png)
 
-Monster Scope is a monster bestiary add-on for Minecraft Bedrock Edition (v0.1.0).
+Monster Scope is a monster bestiary add-on for Minecraft Bedrock Edition (v1.0.0).
 **Aim at a mob and scan it** to see its name, HP bar, and category on the HUD; the first scan registers it in your bestiary. Collect all 48 species to complete your own monster encyclopedia.
 
 ## What it adds
