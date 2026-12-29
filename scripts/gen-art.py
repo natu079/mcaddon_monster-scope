@@ -588,6 +588,7 @@ def draw_thumbnail(logo32: Image.Image) -> Image.Image:
     img.alpha_composite(jp_text("魔物図鑑", 34, purple), (334, 178))
     img.alpha_composite(pixel_text("SCAN · COLLECT · COMPLETE", 8, 2, cyan), (336, 238))
     img.alpha_composite(pixel_text("MINECRAFT BEDROCK ADDON", 8, 2, dim), (336, 280))
+    img.alpha_composite(pixel_text("NATUNOA Studio / natu079", 7, 2, (206, 186, 136, 255)), (336, 306))
     return img
 
 
