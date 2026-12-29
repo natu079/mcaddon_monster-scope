@@ -17,7 +17,7 @@
   - ギャラリー: スクリーンショット4枚＋`MCPEDL`タイトルのサムネイルを登録済み
 - AORIN: **公開済み** — https://aorin.net/v/Monster-Scope-gm0Y/
   - 説明文・スクリーンショット4枚・v1.0.0ファイル・MITライセンス・AIで生成タグを設定済み
-- クラフターズコロニー: **未投稿** — ログイン後に投稿
+- クラフターズコロニー: **公開済み** — https://minecraft-mcworld.com/286480/
 - MCPEDL: **未同期** — CurseForge 承認後に CurseForge Import（Project ID 1914852）を実行
 
 ## 用意するファイル
@@ -74,5 +74,5 @@ Scan mobs to register them in a stylish bestiary with HP-bar HUD, discovery effe
 - GitHub Release: https://github.com/natu079/mcaddon_monster-scope/releases/tag/v1.0.0
 - CurseForge: https://www.curseforge.com/minecraft-bedrock/addons/monster-scope （Project ID 1914852 / 審査中）
 - AORIN: https://aorin.net/v/Monster-Scope-gm0Y/
-- クラフターズコロニー: 未投稿
+- クラフターズコロニー: https://minecraft-mcworld.com/286480/
 - MCPEDL: https://mcpedl.com/monster-scope/ （CurseForge 承認後に同期予定）
